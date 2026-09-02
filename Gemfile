@@ -54,4 +54,4 @@ end
 # Production gems
 gem "puma", "~> 6.4"
 gem "dotenv-rails", "~> 3.1"
-gem "prometheus-client", "~> 4.2"  # For HPA metrics
+gem "prometheus-client", "~> 5.0"  # For HPA metrics
